@@ -4,7 +4,7 @@
     "usernamehw.errorlens",
     "esbenp.prettier-vscode",
     "dbaeumer.vscode-eslint",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "wix.vscode-import-cost"
   ]
 }
